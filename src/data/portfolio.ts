@@ -62,6 +62,7 @@ export const projects: Project[] = [
       "Directed by Dakxin Chhara · Nomad Movies Pvt Ltd · Rajasthani / Haryanvi language · Stage OTT",
     description:
       "A regional-language feature for the Stage platform, shot across demanding locations with a fast-moving unit.",
+    trailerUrl: "https://youtu.be/h2GtVkXGV3w?si=rKB01ysfcqUlH5B4",
     contributions: [
       "Casting management",
       "Scheduling",
