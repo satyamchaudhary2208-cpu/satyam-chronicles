@@ -203,6 +203,17 @@ function ProjectCard({
               </li>
             ))}
           </ul>
+          {project.trailerUrl && (
+            <a
+              href={project.trailerUrl}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`Watch the trailer for ${project.title} (opens in a new tab)`}
+              className="meta mt-6 inline-flex items-center gap-2 text-olive underline underline-offset-4"
+            >
+              Watch trailer <span aria-hidden="true">↗</span>
+            </a>
+          )}
         </div>
       )}
     </article>

@@ -24,6 +24,7 @@ export type Project = {
   role: string;
   credits: string;
   description: string;
+  trailerUrl?: string;
   contributions: string[];
   image: string;
   size: "wide" | "tall" | "regular";
